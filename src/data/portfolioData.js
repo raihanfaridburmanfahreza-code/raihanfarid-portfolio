@@ -11,6 +11,7 @@ export const PROFILE = {
   brandWords: ['RAW', 'EXPRESSIVE', 'PURPOSEFUL'],
   values: ['Stay raw.', 'Explore deeply.', 'Trust the process.'],
   links: {
+    vercel: 'https://raihanfarid-portfolio.vercel.app/',
     framer: 'https://raihanfarid.framer.website/',
     figmaMake: 'https://www.figma.com/make/eCdMu5pNKhK9dPwOE0nS6Y',
     figmaDesign: 'https://www.figma.com/design/2KZAacYuts4WKjuwizApHC',

@@ -116,8 +116,8 @@ export default function App() {
                       Framer Site ↗
                     </a>
                   </Magnet>
-                  <a href={PROFILE.links.figmaMake} target="_blank" rel="noopener noreferrer" className="btn">
-                    Figma Make ↗
+                  <a href={PROFILE.links.vercel} target="_blank" rel="noopener noreferrer" className="btn">
+                    Vercel Live ↗
                   </a>
                 </div>
               </div>
@@ -600,8 +600,8 @@ export default function App() {
                   <a href={PROFILE.links.framer} target="_blank" rel="noopener noreferrer">
                     Framer Portfolio — {PROFILE.links.framer} ↗
                   </a>
-                  <a href={PROFILE.links.figmaMake} target="_blank" rel="noopener noreferrer">
-                    Figma Make — {PROFILE.links.figmaMake} ↗
+                  <a href={PROFILE.links.vercel} target="_blank" rel="noopener noreferrer">
+                    Vercel Portfolio — {PROFILE.links.vercel} ↗
                   </a>
                   <a href={PROFILE.links.figmaDesign} target="_blank" rel="noopener noreferrer">
                     Figma Design — {PROFILE.links.figmaDesign} ↗
