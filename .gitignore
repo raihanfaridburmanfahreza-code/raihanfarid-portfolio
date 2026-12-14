@@ -1,0 +1,5 @@
+/.figma/entity_refs.json
+node_modules/
+dist/
+*.pdf
+portfolio-print.html

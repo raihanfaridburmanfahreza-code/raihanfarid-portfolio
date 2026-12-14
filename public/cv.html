@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raihan Farid Burman Fahreza — Curriculum Vitae (EFDM)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #000000;
+      --muted: #4b4b4b;
+      --subtle: #6e6e6e;
+      --line: #d9d9d9;
+      --surface: #f5f5f3;
+      --accent: #fe3b1f;
+      --bg: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: #e5e5e3;
+      color: var(--ink);
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+      font-size: 9pt;
+      line-height: 1.44;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-color: rgba(0, 0, 0, 0.28);
+      text-underline-offset: 2px;
+    }
+
+    .sheet-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      padding: 24px 16px;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: var(--bg);
+      padding: 13mm 15mm 12mm;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .cv-header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .eyebrow {
+      font-size: 7.2pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .cv-name {
+      font-family: 'Archivo Narrow', Arial, sans-serif;
+      font-size: 24pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      color: var(--ink);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+
+    .cv-role {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: #222;
+      margin-bottom: 6px;
+    }
+
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      font-size: 8.1pt;
+      color: var(--muted);
+    }
+
+    .page-2-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 7px;
+      margin-bottom: 13px;
+    }
+
+    .page-2-header .mini-name {
+      font-family: 'Archivo Narrow', Arial, sans-serif;
+      font-size: 12pt;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .page-2-header .mini-tag {
+      font-size: 7.2pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 57mm 1fr;
+      gap: 9.5mm;
+      flex: 1;
+    }
+
+    .sidebar {
+      border-right: 1px solid var(--line);
+      padding-right: 7mm;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .main-col {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .sec-title {
+      font-size: 7.4pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink);
+      padding-bottom: 3px;
+      border-bottom: 1px solid var(--ink);
+      margin-bottom: 7px;
+    }
+
+    .summary-box {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 8px 11px;
+      font-size: 8.7pt;
+      color: #1f1f1f;
+      line-height: 1.46;
+    }
+
+    .entry { margin-bottom: 8.5px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .entry-title { font-size: 9.3pt; font-weight: 700; color: var(--ink); }
+    .entry-date { font-size: 7.8pt; font-weight: 600; color: var(--subtle); white-space: nowrap; }
+    .entry-sub { font-size: 8.4pt; font-weight: 500; color: var(--muted); margin-bottom: 2.5px; }
+
+    ul.bullets {
+      padding-left: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+    ul.bullets li { font-size: 8.4pt; color: #262626; line-height: 1.4; }
+
+    .edu-item { margin-bottom: 8px; }
+    .edu-item:last-child { margin-bottom: 0; }
+    .edu-school { font-weight: 700; font-size: 8.9pt; color: var(--ink); }
+    .edu-deg { font-size: 8.2pt; color: #222; font-weight: 600; }
+    .edu-meta { font-size: 7.6pt; color: var(--subtle); margin-bottom: 3px; }
+    .edu-note { font-size: 7.8pt; color: var(--muted); line-height: 1.38; }
+
+    .skill-group { margin-bottom: 7px; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-label { font-size: 7.6pt; font-weight: 700; color: var(--ink); margin-bottom: 2px; }
+    .skill-list { font-size: 7.9pt; color: var(--muted); line-height: 1.42; }
+
+    .tag-wrap { display: flex; flex-wrap: wrap; gap: 3.5px; margin-top: 3px; }
+    .tag {
+      font-size: 7.2pt;
+      font-weight: 600;
+      padding: 1.5px 5px;
+      border: 1px solid #000;
+      color: #000;
+      background: #fff;
+    }
+
+    .link-item {
+      margin-bottom: 5.5px;
+      font-size: 7.7pt;
+      line-height: 1.32;
+      word-break: break-all;
+    }
+    .link-label {
+      display: block;
+      font-size: 7pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .pub-card {
+      padding: 7.5px 10px;
+      border: 1px solid var(--line);
+      border-left: 2.5px solid var(--ink);
+      background: var(--surface);
+      margin-bottom: 7.5px;
+    }
+    .pub-card:last-child { margin-bottom: 0; }
+    .pub-badge {
+      display: inline-block;
+      font-size: 6.8pt;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      background: var(--ink);
+      color: #fff;
+      padding: 1px 5px;
+      margin-bottom: 3px;
+    }
+    .pub-badge.red { background: var(--accent); }
+    .pub-title { font-size: 8.7pt; font-weight: 700; color: var(--ink); line-height: 1.32; margin-bottom: 2px; }
+    .pub-meta { font-size: 7.9pt; color: var(--muted); line-height: 1.38; margin-bottom: 3px; }
+    .pub-url { font-size: 7.4pt; color: #111; word-break: break-all; line-height: 1.32; }
+
+    .cv-footer {
+      border-top: 1px solid var(--line);
+      padding-top: 6px;
+      margin-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.3pt;
+      color: var(--subtle);
+    }
+
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      html, body { background: #ffffff; }
+      .sheet-stack { padding: 0; gap: 0; }
+      .page { box-shadow: none; margin: 0; page-break-after: always; break-after: page; }
+      .page:last-child { page-break-after: auto; break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet-stack">
+    <!-- PAGE 1 -->
+    <section class="page" id="page-1">
+      <div>
+        <header class="cv-header">
+          <div class="eyebrow">Curriculum Vitae · English for Digital Media</div>
+          <h1 class="cv-name">RAIHAN FARID BURMAN FAHREZA</h1>
+          <div class="cv-role">Visual Designer · Brand Identity &amp; Zine Artist · English Literature Undergraduate</div>
+          <div class="contact-strip">
+            <span>Bogor Regency, West Java, Indonesia</span>
+            <span>|</span>
+            <span>+62 896 8270 9674</span>
+            <span>|</span>
+            <a href="mailto:raihanfaridburmanfahreza@gmail.com">raihanfaridburmanfahreza@gmail.com</a><br />
+            <a href="https://raihanfarid.framer.website/">raihanfarid.framer.website</a>
+            <span>|</span>
+            <a href="https://www.figma.com/make/eCdMu5pNKhK9dPwOE0nS6Y">figma.com/make/eCdMu5pNKhK9dPwOE0nS6Y</a>
+          </div>
+        </header>
+
+        <div class="cv-grid">
+          <aside class="sidebar">
+            <div>
+              <h2 class="sec-title">Education</h2>
+              <div class="edu-item">
+                <div class="edu-school">Universitas Pamulang</div>
+                <div class="edu-deg">B.A. in English Literature (S1 Sastra Inggris)</div>
+                <div class="edu-meta">Sep 2022 – Jan 2027 (Expected)</div>
+                <p class="edu-note">Produced visual layouts, linguistic carousel campaigns, and presentations for postcolonial literature, cross-cultural negotiation, and digital media coursework.</p>
+              </div>
+              <div class="edu-item">
+                <div class="edu-school">SMK Al Amanah</div>
+                <div class="edu-deg">Software Engineering</div>
+                <div class="edu-meta">Jan 2019 – Jun 2022</div>
+                <p class="edu-note">Technical foundation in web markup, UI implementation, and logical problem solving.</p>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="sec-title">Skills</h2>
+              <div class="skill-group">
+                <div class="skill-label">Digital Media &amp; Writing</div>
+                <div class="skill-list">Digital Storytelling, Social Media Campaigns, Online Journalism (5W+1H), Linguistic &amp; Cultural Copywriting, Academic &amp; Fiction Writing</div>
+              </div>
+              <div class="skill-group">
+                <div class="skill-label">Visual, Zine &amp; Brand Design</div>
+                <div class="skill-list">Brand Identity Systems, Brutalist Editorial Layout, Zine &amp; Screenprint Posters, Mixed-Media Collage, Apparel Mockups</div>
+              </div>
+              <div class="skill-group">
+                <div class="skill-label">Tools &amp; Stack</div>
+                <div class="tag-wrap">
+                  <span class="tag">Affinity</span>
+                  <span class="tag">Photoshop</span>
+                  <span class="tag">Illustrator</span>
+                  <span class="tag">Figma</span>
+                  <span class="tag">Framer</span>
+                  <span class="tag">React / ReactBits</span>
+                  <span class="tag">Canva</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="sec-title">Languages</h2>
+              <div class="skill-list">
+                <strong>Indonesian:</strong> Native<br />
+                <strong>English:</strong> Upper-Intermediate (Academic &amp; Creative)
+              </div>
+            </div>
+          </aside>
+
+          <div class="main-col">
+            <div>
+              <h2 class="sec-title">Professional Summary</h2>
+              <div class="summary-box">
+                English Literature undergraduate at Universitas Pamulang with hands-on experience in visual design, brand identity systems, and digital storytelling. Combining linguistic precision with raw brutalist and mixed-media aesthetics, I help brands, cultural communities, and publications communicate clear, memorable narratives across print and web media.
+              </div>
+            </div>
+
+            <div>
+              <h2 class="sec-title">Work &amp; Creative Experience</h2>
+
+              <div class="entry">
+                <div class="entry-head">
+                  <div class="entry-title">Visual Designer (Intern)</div>
+                  <div class="entry-date">Jun 2025 – Sep 2025</div>
+                </div>
+                <div class="entry-sub">Radio CBB 105.4 FM · Tangerang / Bogor</div>
+                <ul class="bullets">
+                  <li>Designed promotional visual assets for Radio CBB programs across multiple social media platforms.</li>
+                  <li>Managed editorial layouts and typographic consistency aligned with the station's brand identity.</li>
+                </ul>
+              </div>
+
+              <div class="entry">
+                <div class="entry-head">
+                  <div class="entry-title">Founder &amp; Creative Director</div>
+                  <div class="entry-date">2026</div>
+                </div>
+                <div class="entry-sub">riddlebusharchive · Streetwear &amp; Merchandise Concept</div>
+                <ul class="bullets">
+                  <li>Directed brand development and graphic placement, translating mixed-media artwork into realistic apparel mockups.</li>
+                </ul>
+              </div>
+
+              <div class="entry">
+                <div class="entry-head">
+                  <div class="entry-title">Brand Identity Designer</div>
+                  <div class="entry-date">2025 – 2026</div>
+                </div>
+                <div class="entry-sub">connects.people · Independent Community Brand</div>
+                <ul class="bullets">
+                  <li>Created a cohesive DIY zine identity system including circular mascot badges, horizontal wordmark lockups, and floral community posters.</li>
+                </ul>
+              </div>
+
+              <div class="entry">
+                <div class="entry-head">
+                  <div class="entry-title">Digital Artist &amp; Freelance Visual Designer</div>
+                  <div class="entry-date">2024 – Present</div>
+                </div>
+                <div class="entry-sub">untitledvideotape &amp; Independent Practice</div>
+                <ul class="bullets">
+                  <li>Produced self-initiated zines, screenprint posters, and editorial campaigns including <em>Visual Explorations Vol. 1</em>, <em>RESIST</em>, and <em>Dopamine V3</em>.</li>
+                </ul>
+              </div>
+
+              <div class="entry">
+                <div class="entry-head">
+                  <div class="entry-title">Program Facilitator &amp; Volunteer</div>
+                  <div class="entry-date">Sep 2025</div>
+                </div>
+                <div class="entry-sub">PMKM Community Service · Taman Baca Situ Rompong, South Tangerang</div>
+                <ul class="bullets">
+                  <li>Facilitated a 3-day English speaking and literacy program for children aged 5–13 using illustrated storybooks and interactive vocabulary games.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="cv-footer">
+        <span>Raihan Farid Burman Fahreza — Curriculum Vitae</span>
+        <span>Page 1 of 2</span>
+      </footer>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page-2">
+      <div>
+        <div class="page-2-header">
+          <div class="mini-name">RAIHAN FARID BURMAN FAHREZA</div>
+          <div class="mini-tag">Publications, EFDM Projects &amp; Graphic Archive · Page 2</div>
+        </div>
+
+        <div class="cv-grid">
+          <aside class="sidebar">
+            <div>
+              <h2 class="sec-title">Certifications</h2>
+              <div class="edu-item">
+                <div class="edu-school">Intro to Digital Marketing</div>
+                <div class="edu-deg">RevoU Mini Course · Feb 2026</div>
+                <p class="edu-note">1-week intensive training on digital channels &amp; strategy.<br />Cert No.: <strong>DMMC-09022026-01-1-00046</strong></p>
+              </div>
+              <div class="edu-item">
+                <div class="edu-school">Official Internship Certificate</div>
+                <div class="edu-deg">Radio CBB 105.4 FM · Jul 2025</div>
+                <p class="edu-note">Issued upon completion of UNPAM visual design internship.</p>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="sec-title">Web Portfolios &amp; Channels</h2>
+              <div class="link-item">
+                <span class="link-label">Web Portfolio (Framer)</span>
+                <a href="https://raihanfarid.framer.website/">https://raihanfarid.framer.website/</a>
+              </div>
+              <div class="link-item">
+                <span class="link-label">Figma Make (Web)</span>
+                <a href="https://www.figma.com/make/eCdMu5pNKhK9dPwOE0nS6Y">https://www.figma.com/make/eCdMu5pNKhK9dPwOE0nS6Y</a>
+              </div>
+              <div class="link-item">
+                <span class="link-label">GitHub</span>
+                <a href="https://github.com/raihanfaridburmanfahreza-code">github.com/raihanfaridburmanfahreza-code</a>
+              </div>
+              <div class="link-item">
+                <span class="link-label">Instagram</span>
+                <a href="https://www.instagram.com/0111.0010_/">@0111.0010_</a> · <a href="https://www.instagram.com/untitledvideotape/">@untitledvideotape</a> · <a href="https://www.instagram.com/riddlebusharchive/">@riddlebusharchive</a>
+              </div>
+              <div class="link-item">
+                <span class="link-label">X (Twitter)</span>
+                <a href="https://x.com/alsoknovvnas">x.com/alsoknovvnas</a>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="sec-title">Brand Identity</h2>
+              <div class="skill-list">
+                <strong>Brand Words:</strong><br />
+                Raw · Expressive · Purposeful<br /><br />
+                <strong>Core Values:</strong><br />
+                Stay raw. Explore deeply. Trust the process.
+              </div>
+            </div>
+          </aside>
+
+          <div class="main-col">
+            <div>
+              <h2 class="sec-title">Academic Publication &amp; Literary Collaboration</h2>
+              <div class="pub-card">
+                <span class="pub-badge red">Peer-Reviewed Journal · NOSLLTL (UNPAM)</span>
+                <div class="pub-title">Efektivitas Buku Cerita Bergambar Dalam Meningkatkan Kemampuan Berbicara Bahasa Inggris Anak Di Ruang Belajar Nonformal</div>
+                <div class="pub-meta">
+                  <strong>Authors:</strong> Zabina Aulia Zahra, Nadya Zulaika, Asri Astuti, Fanny Khofifah, Khaira Ayuda Ramadhani, Ika Ratantra Pujawali, Kidero Fairuz Nadhif, Muhammad Rayhan Diaz, &amp; <strong>Raihan Farid Burman Fahreza</strong> (2025). <em>Pengabdian (NOSLLTL)</em>, Vol. 2, No. 3, pp. 112–118.
+                </div>
+                <div class="pub-url">
+                  <strong>DOI:</strong> <a href="https://doi.org/10.32493/noslltl.v2i3.55152">https://doi.org/10.32493/noslltl.v2i3.55152</a><br />
+                  <strong>OJS Citation:</strong> <a href="https://openjournal.unpam.ac.id/index.php/NOSLLTL/citationstylelanguage/get/chicago-author-date?submissionId=55152&amp;publicationId=49474">openjournal.unpam.ac.id/index.php/NOSLLTL/...submissionId=55152</a>
+                </div>
+              </div>
+
+              <div class="pub-card">
+                <span class="pub-badge">Published Anthology · The Art of Words (pp. 39–43)</span>
+                <div class="pub-title">"November in Gadog" — English Short Story (CV Detak Pustaka, Dec 2025)</div>
+                <div class="pub-meta">
+                  Authored an original English short story inspired by Bogor indie band Texpack's track <em>"Gadog"</em>, exploring creative identity and everyday working life in Puncak.
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="sec-title">EFDM Coursework &amp; Selected Design Projects</h2>
+
+              <div class="pub-card">
+                <span class="pub-badge red">Online News Article · 5W+1H Journalism</span>
+                <div class="pub-title">PMKM di Taman Baca Situ Rompong: Mahasiswa Kenalkan Bahasa Inggris Lewat Buku Cerita Bergambar</div>
+                <div class="pub-meta">
+                  Kompasiana feature (Sep 15, 2025 · 563 words) documenting the UNPAM community English literacy initiative in Ciputat Timur using structured 5W+1H reporting.
+                </div>
+                <div class="pub-url">
+                  <a href="https://www.kompasiana.com/zabinazahra7625/68c80f34ed6415285c784df3/pmkm-di-taman-baca-situ-rompong-mahasiswa-kenalkan-bahasa-inggris-lewat-buku-cerita-bergambar">kompasiana.com/zabinazahra7625/.../pmkm-di-taman-baca-situ-rompong...</a>
+                </div>
+              </div>
+
+              <div class="pub-card">
+                <span class="pub-badge">Social Media Campaigns · EFDM Coursework</span>
+                <div class="pub-title">"Straight Outta Slang" Linguistic Carousel &amp; "Authentic Creamy &amp; Refreshing" Poster</div>
+                <div class="pub-meta">
+                  <strong>1) Straight Outta Slang:</strong> 4-panel hip-hop linguistic carousel decoding N.W.A's slang lexicon (<em>Gankin'</em>, <em>Wuddup</em>, <em>Naw</em>, <em>Sucka</em>) with archival B&amp;W halftones.<br />
+                  <strong>2) Es Cendol Campaign:</strong> English visual ad pairing studio photography with concise sensory copy supporting local vendors.
+                </div>
+              </div>
+
+              <div class="pub-card">
+                <span class="pub-badge">Selected Zine, Poster &amp; Brand Systems</span>
+                <div class="pub-title">connects.people · RESIST V2 · Dopamine V3 · Ride Bikes Fight Fascism!! · Love Cats, Hate Cops · Stiitch · Thank You, Workers*!</div>
+                <div class="pub-meta">
+                  Created experimental posters, photocopied two-page protest zine spreads, CRT-scanline typography collages, Y2K post-internet flyers, and complete brand identity badges using Affinity, Photoshop, and Figma.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="cv-footer">
+        <span>Raihan Farid Burman Fahreza — Curriculum Vitae</span>
+        <span>Page 2 of 2</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
