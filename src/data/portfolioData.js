@@ -6,10 +6,6 @@ export const PROFILE = {
   vocational: 'SMK Al Amanah — Software Engineering',
   phone: '+62 896 8270 9674',
   email: 'raihanfaridburmanfahreza@gmail.com',
-  brandStatement:
-    'I help cultural stories, local brands, and communities connect with audiences through visual design, editorial storytelling, and English digital media.',
-  brandWords: ['RAW', 'EXPRESSIVE', 'PURPOSEFUL'],
-  values: ['Stay raw.', 'Explore deeply.', 'Trust the process.'],
   links: {
     vercel: 'https://raihanfarid-portfolio.vercel.app/',
     framer: 'https://raihanfarid.framer.website/',
@@ -28,45 +24,271 @@ export const PROFILE = {
   },
 };
 
-export const TOC_GROUPS = [
+export const INDEX_SECTIONS = [
   {
-    group: '01 / STRATEGY & BRAND',
-    items: [
-      { id: 'cover', label: 'Brand Statement & Identity' },
-      { id: 'system', label: '50% / 100% / 300% Type & Palette' },
-      { id: 'voice', label: 'Tone of Voice & Values' },
-    ],
+    id: 'showcase',
+    code: '01',
+    label: 'Selected Works Reel',
+    group: 'VISUAL SHOWCASE',
+    summary:
+      'Interactive liquid-lens gallery spotlighting music tee graphics (Patti Smith, Alvvays, The Radio Dept., The Sundays, Sade), Aphex Twin posters, ASCII glitch prints, and zine spreads.',
+    metric: '12 Featured Pieces · WebGL Carousel',
   },
   {
-    group: '02 / EFDM COURSEWORK',
-    items: [
-      { id: 'campaigns', label: 'Social Campaigns (Straight Outta Slang & Es Cendol)' },
-      { id: 'journalism', label: '5W+1H Online News Article (Kompasiana)' },
-      { id: 'publication', label: 'NOSLLTL Academic Publication (UNPAM)' },
-      { id: 'literature', label: '"November in Gadog" (The Art of Words)' },
-    ],
+    id: 'campaigns',
+    code: '03',
+    label: 'EFDM Campaigns',
+    group: 'LINGUISTIC & VISUAL',
+    summary:
+      'Straight Outta Slang 4-panel hip-hop lexicon carousel and the English Es Cendol studio culinary campaign.',
+    metric: '2 Case Studies · Problem–Action–Result',
   },
   {
-    group: '03 / GRAPHIC & ZINE ARCHIVE',
-    items: [
-      { id: 'connectspeople', label: 'connects.people Brand System' },
-      { id: 'archive', label: 'RESIST, Dopamine V3, Ride Bikes, Stiitch & More' },
-      { id: 'archive', label: 'Visual Explorations Vol. 1 & Riddlebusharchive' },
-    ],
+    id: 'journalism',
+    code: '04',
+    label: 'News & Journal',
+    group: 'JOURNALISM & ACADEMIC',
+    summary:
+      'Kompasiana 5W+1H feature report (563 words) and peer-reviewed UNPAM NOSLLTL academic co-publication on picture-book English fluency.',
+    metric: 'DOI 10.32493 · 5W+1H Verified',
   },
   {
-    group: '04 / PROOF & CONTACT',
-    items: [
-      { id: 'system', label: 'Experience & Certifications (Radio CBB, RevoU)' },
-      { id: 'contact', label: 'Direct Channels & CV PDF' },
-    ],
+    id: 'literature',
+    code: '05',
+    label: 'Fiction & Identity',
+    group: 'PRINT & BRAND SYSTEM',
+    summary:
+      'Published short story "November in Gadog" in The Art of Words (pp. 39–43) alongside the complete connects.people hand-inked identity system.',
+    metric: 'CV Detak Pustaka · 4 Brand Assets',
+  },
+  {
+    id: 'archive',
+    code: '06',
+    label: 'Graphic Archive',
+    group: 'PSD 2–22 & ZINE ARCHIVE',
+    summary:
+      'Full filterable catalog spanning music apparel mockups, CRT/ASCII posters, AONC bumper stickers, protest zines, and Framer direction works.',
+    metric: '20 Cataloged Artworks · B/W Toggles',
+  },
+  {
+    id: 'system',
+    code: '07',
+    label: 'System & Dossier',
+    group: 'BRAND SPEC & CREDENTIALS',
+    summary:
+      'Pirate-inspired 50% / 100% / 155% condensed type scale, #FE3B1F palette, Radio CBB & RevoU proofs, and physics-enabled EFDM FolderFloat dossier.',
+    metric: 'Interactive Matter.js Dossier',
+  },
+  {
+    id: 'contact',
+    code: '08',
+    label: 'Contact & CV',
+    group: 'CHANNELS & PRINT PDFS',
+    summary:
+      'Direct links to Vercel live build, Framer archive, Figma Design file, GitHub, Instagram accounts, and printable 2-page English CV.',
+    metric: 'Vercel · Framer · English CV PDF',
+  },
+];
+
+export const TICKER_ITEMS = [
+  'PATTI SMITH',
+  'ALVVAYS',
+  'THE RADIO DEPT.',
+  'THE SUNDAYS',
+  'APHEX TWIN V1',
+  'HORSES',
+  'ASCII V2',
+  'SADE',
+  'AONC STICKERS',
+  'RESIST V2',
+  'DOPAMINE V3',
+  'CONNECTS.PEOPLE',
+];
+
+export const FLEX_SHOWCASE_ITEMS = [
+  {
+    src: './assets/works/psd-17-patti-smith.jpg',
+    alt: 'Patti Smith distressed crimson and white halftone guitar crewneck mockup',
+    title: 'PATTI SMITH — RADICALISM HALFTONE',
+    subtitle: 'PSD 17 · Wireframe Constable & Guitar Tee',
+  },
+  {
+    src: './assets/works/psd-16-alvvays-w.jpg',
+    alt: 'Alvvays Blue Rev 5x5 photo grid tee mockup',
+    title: 'ALVVAYS — BLUE REV GRID',
+    subtitle: 'PSD 16 · 5×5 Marigold & Pixel Diamond Tee',
+    variantSrc: './assets/works/psd-16-alvvays-b.jpg',
+    variantLabel: 'Black Tee Edition',
+  },
+  {
+    src: './assets/works/psd-15-radio-dept-b.jpg',
+    alt: 'The Radio Dept. dark CRT scanline book portrait tee mockup',
+    title: 'THE RADIO DEPT. — CRT HALFTONE',
+    subtitle: 'PSD 15 · Scanline Trio Graphic Tee',
+    variantSrc: './assets/works/psd-15-radio-dept-w.jpg',
+    variantLabel: 'White Tee Edition',
+  },
+  {
+    src: './assets/works/psd-14-sundays-b.jpg',
+    alt: 'The Sundays ammonite fossil jigsaw puzzle crewneck mockup',
+    title: 'THE SUNDAYS — FOSSIL PUZZLE',
+    subtitle: 'PSD 14 · Ammonite Texture & Interlock Tee',
+    variantSrc: './assets/works/psd-14-sundays-w.jpg',
+    variantLabel: 'White Tee Edition',
+  },
+  {
+    src: './assets/works/psd-2-sade-mockup.jpg',
+    alt: 'Sade split-frame distressed crackle silhouette crewneck tee',
+    title: 'SADE — CRACKLE SILHOUETTE',
+    subtitle: 'PSD 02 · Split-Frame Editorial Apparel',
+  },
+  {
+    src: './assets/works/psd-13-aphex-twin-v1.jpg',
+    alt: 'Aphex Twin APX_TERM_V3.1 distressed tracklist poster',
+    title: 'APHEX TWIN — APX_TERM_V3.1',
+    subtitle: 'PSD 13 · Analytic Performance Sequence Poster',
+  },
+  {
+    src: './assets/works/psd-10-horses.jpg',
+    alt: 'Horses night daisy field with glowing white horse and square glitch tiles',
+    title: 'HORSES — MAGICAL / SERENE / ENCHANTING',
+    subtitle: 'PSD 10 · Night Field Pixel-Tile Distortion',
+  },
+  {
+    src: './assets/works/psd-9-ascii-v2.jpg',
+    alt: 'ASCII V2 Buddha numeric silhouette with cyan and magenta CRT waves',
+    title: 'ASCII V2 — NUMERIC MEDITATION',
+    subtitle: 'PSD 09 · Devanagari Om & CRT Wave Poster',
+  },
+  {
+    src: './assets/works/resist-v2.jpg',
+    alt: 'RESIST two-page photocopied protest zine spread',
+    title: 'RESIST — V2 ZINE SPREAD',
+    subtitle: 'PSD 22 · Photocopied Manifesto Layout',
+  },
+  {
+    src: './assets/works/dopamine-v3.jpg',
+    alt: 'Dopamine CRT scanline crimson editorial collage poster',
+    title: 'DOPAMINE [ˈDƏƱPƏMIːN] V3',
+    subtitle: 'Phonetic Lexicon & Scanline Collage',
+  },
+  {
+    src: './assets/works/ride-bikes.jpg',
+    alt: 'Ride Bikes Fight Fascism screenprint poster',
+    title: 'RIDE BIKES FIGHT FASCISM!!',
+    subtitle: 'Activist Woodcut & Crimson Screenprint',
+  },
+  {
+    src: './assets/works/stiitch-poster-v2.jpg',
+    alt: 'Stiitch Stay Weird Swag Y2K ASCII flyer',
+    title: 'STIITCH — STAY WEIRD / SWAG',
+    subtitle: 'Post-Internet ASCII Grid Flyer',
   },
 ];
 
 export const ARCHIVE_WORKS = [
   {
+    id: 'psd-17-patti',
+    category: 'MUSIC & APPAREL',
+    tag: 'TEE MOCKUP · PSD 17',
+    title: 'PATTI SMITH — Radicalism Halftone',
+    subtitle: 'Halftone guitar portrait with white crosshair constellation geometry, newsprint fragments, and distressed crimson title.',
+    image: './assets/works/psd-17-patti-smith.jpg',
+    aspect: '1 / 1',
+  },
+  {
+    id: 'psd-16-alvvays',
+    category: 'MUSIC & APPAREL',
+    tag: 'TEE MOCKUP · PSD 16',
+    title: 'ALVVAYS — Blue Rev 5×5 Grid',
+    subtitle: '5×5 marigold & cyan band tile matrix topped with a pixelated magenta diamond emblem on navy-staged white cotton.',
+    image: './assets/works/psd-16-alvvays-w.jpg',
+    variantImage: './assets/works/psd-16-alvvays-b.jpg',
+    variantLabel: 'Switch to Black Tee (-B)',
+    primaryLabel: 'White Tee (-W)',
+    aspect: '1 / 1',
+  },
+  {
+    id: 'psd-15-radio-dept',
+    category: 'MUSIC & APPAREL',
+    tag: 'TEE MOCKUP · PSD 15',
+    title: 'THE RADIO DEPT. — Scanline Trio',
+    subtitle: 'Dark halftone photograph of three masked figures framed by bold stacked sans-serif lettering.',
+    image: './assets/works/psd-15-radio-dept-b.jpg',
+    variantImage: './assets/works/psd-15-radio-dept-w.jpg',
+    variantLabel: 'Switch to White Tee (-W)',
+    primaryLabel: 'Black Tee (-B)',
+    aspect: '1 / 1',
+  },
+  {
+    id: 'psd-14-sundays',
+    category: 'MUSIC & APPAREL',
+    tag: 'TEE MOCKUP · PSD 14',
+    title: 'THE SUNDAYS — Ammonite Puzzle',
+    subtitle: 'Seafoam fossil spiral print fracturing cleanly into interlocking geometric jigsaw silhouettes.',
+    image: './assets/works/psd-14-sundays-b.jpg',
+    variantImage: './assets/works/psd-14-sundays-w.jpg',
+    variantLabel: 'Switch to White Tee (-W)',
+    primaryLabel: 'Black Tee (-B)',
+    aspect: '1 / 1',
+  },
+  {
+    id: 'psd-2-sade',
+    category: 'MUSIC & APPAREL',
+    tag: 'TEE MOCKUP · PSD 02',
+    title: 'SADE — Crackle Silhouette',
+    subtitle: 'High-contrast split-frame portrait in warm ivory and burnt sienna crackle with burgundy serif typography.',
+    image: './assets/works/psd-2-sade-mockup.jpg',
+    aspect: '1 / 1',
+  },
+  {
+    id: 'psd-13-aphex',
+    category: 'DIGITAL & GLITCH',
+    tag: 'POSTER · PSD 13',
+    title: 'APHEX TWIN — APX_TERM_V3.1',
+    subtitle: 'Distressed RDJ portrait paired with oxidized logo plate and 8-track analytic performance sequencing footer.',
+    image: './assets/works/psd-13-aphex-twin-v1.jpg',
+    aspect: '4 / 5',
+  },
+  {
+    id: 'psd-10-horses',
+    category: 'DIGITAL & GLITCH',
+    tag: 'POSTER · PSD 10',
+    title: 'HORSES — Night Field Distortion',
+    subtitle: 'Twilight cosmos flower horizon and luminous white horse fractured by neon-framed wave distortion tiles.',
+    image: './assets/works/psd-10-horses.jpg',
+    aspect: '4 / 5',
+  },
+  {
+    id: 'psd-9-ascii',
+    category: 'DIGITAL & GLITCH',
+    tag: 'ASCII CRT · PSD 09',
+    title: 'ASCII V2 — Numeric Om Study',
+    subtitle: 'Meditative ASCII numeral silhouette under a textured green Om symbol framed by cyan/magenta CRT warp.',
+    image: './assets/works/psd-9-ascii-v2.jpg',
+    aspect: '3 / 4',
+  },
+  {
+    id: 'psd-7-sticker-2',
+    category: 'ZINES & STICKERS',
+    tag: 'STICKER · PSD 07',
+    title: 'AONC — "WORK SUCKS, I KNOW."',
+    subtitle: 'Acid-yellow bumper sticker uniting comic halftone strider, skate-truck blueprint, and red script overlay.',
+    image: './assets/works/psd-7-sticker-aonc-2.png',
+    aspect: '16 / 6',
+  },
+  {
+    id: 'psd-6-sticker-1',
+    category: 'ZINES & STICKERS',
+    tag: 'STICKER · PSD 06',
+    title: 'AONC — "I’M RIDING OUT MY TRIP"',
+    subtitle: 'Fiery amber rose backdrop under five spiky starbursts and skewed chrome Y2K block lettering.',
+    image: './assets/works/psd-6-sticker1-aonc.png',
+    aspect: '16 / 6',
+  },
+  {
     id: 'resist-v2',
-    category: 'ZINES & PROTEST',
+    category: 'ZINES & STICKERS',
     tag: 'ZINE SPREAD · PSD 22',
     title: 'RESIST (V2 Spread)',
     subtitle: 'Photocopied two-page protest zine pairing thresholded B&W halftones with red manifesto type.',
@@ -75,7 +297,7 @@ export const ARCHIVE_WORKS = [
   },
   {
     id: 'dopamine-v3',
-    category: 'ZINES & PROTEST',
+    category: 'DIGITAL & GLITCH',
     tag: 'COLLAGE POSTER · V3',
     title: 'Dopamine [ˈdəʊpəmiːn]',
     subtitle: 'CRT-scanline brutalist poster pairing phonetic dictionary entry with crimson blocks.',
@@ -84,7 +306,7 @@ export const ARCHIVE_WORKS = [
   },
   {
     id: 'ride-bikes',
-    category: 'ZINES & PROTEST',
+    category: 'ZINES & STICKERS',
     tag: 'SCREENPRINT · ACTIVISM',
     title: 'RIDE BIKES FIGHT FASCISM!!',
     subtitle: 'Jet-black & crimson screenprint poster with woodcut display typography.',
@@ -93,7 +315,7 @@ export const ARCHIVE_WORKS = [
   },
   {
     id: 'love-cats',
-    category: 'ZINES & PROTEST',
+    category: 'ZINES & STICKERS',
     tag: 'STREET PUNK · GRAPHIC',
     title: 'LOVE CATS, HATE COPS',
     subtitle: 'Distressed concrete-grain poster with anarchy typography and gritty street collage.',
@@ -102,7 +324,7 @@ export const ARCHIVE_WORKS = [
   },
   {
     id: 'thank-you-workers',
-    category: 'ZINES & PROTEST',
+    category: 'ZINES & STICKERS',
     tag: 'EDITORIAL CARTOON',
     title: 'Thank You, Workers*!',
     subtitle: 'Labor solidarity cartoon poster set on saturated cyan with crisp serif framing.',
@@ -111,7 +333,7 @@ export const ARCHIVE_WORKS = [
   },
   {
     id: 'stiitch-v2',
-    category: 'DIGITAL ART',
+    category: 'DIGITAL & GLITCH',
     tag: 'POST-INTERNET · FLYER',
     title: 'Stiitch — Stay Weird / Swag',
     subtitle: 'Y2K meadow DJ photography layered with neon orange ASCII grids & pixel glitches.',
@@ -120,7 +342,7 @@ export const ARCHIVE_WORKS = [
   },
   {
     id: 'visual-1',
-    category: 'DIGITAL ART',
+    category: 'DIGITAL & GLITCH',
     tag: 'UNTITLEDVIDEOTAPE · 2026',
     title: 'Visual Explorations Vol. 1',
     subtitle: 'Mixed-media poster exploration from raihanfarid.framer.website.',
@@ -129,7 +351,7 @@ export const ARCHIVE_WORKS = [
   },
   {
     id: 'visual-2',
-    category: 'DIGITAL ART',
+    category: 'DIGITAL & GLITCH',
     tag: 'DIGITAL DECAY · 2025',
     title: 'Existential Glitch Study',
     subtitle: 'VHS scanline distortion, floral motifs, and cyber-psychological collage.',
@@ -154,6 +376,15 @@ export const ARCHIVE_WORKS = [
     image: './assets/riddlebush-2.png',
     aspect: '4 / 3',
   },
+];
+
+export const DOSSIER_ITEMS = [
+  { label: 'NOSLLTL Journal (DOI)', value: 'publication' },
+  { label: 'Kompasiana 5W+1H', value: 'journalism' },
+  { label: 'November in Gadog', value: 'literature' },
+  { label: 'Radio CBB 105.4 FM', value: 'system' },
+  { label: 'RevoU DMMC-09022026', value: 'system' },
+  { label: 'Open English CV', value: 'cv' },
 ];
 
 export const NEWS_5W1H = [
