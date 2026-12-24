@@ -433,11 +433,63 @@ export const ARCHIVE_WORKS = [
   },
 ];
 
+export const CERTIFICATIONS = [
+  {
+    title: 'AI in Digital Content for Student Entrepreneurship Innovation',
+    issuer: 'Ioda Academy',
+    date: 'Sep 15, 2026',
+    detail: 'Certificate No. WS-CERT-2026-E46156 · "Pemanfaatan Artificial Intelligence dalam Pengembangan Konten Digital untuk Inovasi Kewirausahaan Mahasiswa."',
+    highlight: true,
+  },
+  {
+    title: 'Financial Literacy & Job Readiness (You RISE Programme)',
+    issuer: 'DBS Foundation & Plan Indonesia',
+    date: 'Sep 15, 2026',
+    detail: 'Certificate of Training Completion — Youth be Ready, Inclusive, Skilled, and Empowered Programme.',
+    highlight: true,
+  },
+  {
+    title: '13th National Seminar on Literature, Linguistics & Language Teaching (NASELLLT-13)',
+    issuer: 'Universitas Pamulang — English Department',
+    date: 'May 21, 2026',
+    detail: 'Certificate No. 0965/C.13/UNPAM/SERT./V/2026 · Participant · "Cultural Identity and Resistance in the Digital Age."',
+    highlight: false,
+  },
+  {
+    title: 'Intro to Digital Marketing — Mini Course',
+    issuer: 'RevoU',
+    date: 'Feb 2026',
+    detail: 'Certificate No. DMMC-09022026-01-1-00046 · 1-week intensive training on digital channels & strategy.',
+    highlight: true,
+  },
+  {
+    title: 'Official Internship Certificate — Visual Designer',
+    issuer: 'Radio CBB 105.4 FM',
+    date: 'Jul 2025',
+    detail: 'Awarded to Universitas Pamulang intern for visual design and social campaign delivery.',
+    highlight: false,
+  },
+  {
+    title: 'PMkM Community Service Certificate (Academic Year 2024/2025)',
+    issuer: 'Universitas Pamulang — Faculty of Letters',
+    date: 'Jun 24, 2025',
+    detail: 'No. 740/C.13//UNPAM/KM/VI/2025 · Active participation & contribution in community empowerment.',
+    highlight: false,
+  },
+  {
+    title: 'Sastrapreneur Events — "Nusantara dalam Sastra"',
+    issuer: 'Universitas Pamulang — Faculty of Letters',
+    date: 'Sep 13, 2023',
+    detail: 'Participant certificate for literary entrepreneurship event.',
+    highlight: false,
+  },
+];
+
 export const DOSSIER_ITEMS = [
+  { label: 'Ioda AI Content Cert', value: 'system' },
+  { label: 'DBS You RISE Cert', value: 'system' },
   { label: 'NOSLLTL Journal (DOI)', value: 'publication' },
   { label: 'Kompasiana 5W+1H', value: 'journalism' },
-  { label: 'November in Gadog', value: 'literature' },
-  { label: 'Radio CBB 105.4 FM', value: 'system' },
   { label: 'RevoU DMMC-09022026', value: 'system' },
   { label: 'Open English CV', value: 'cv' },
 ];

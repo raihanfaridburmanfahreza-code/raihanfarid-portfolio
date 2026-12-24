@@ -17,6 +17,7 @@ import {
 import {
   AI_COMMERCE_PILLARS,
   ARCHIVE_WORKS,
+  CERTIFICATIONS,
   DOSSIER_ITEMS,
   EXPERIENCE,
   FLEX_SHOWCASE_ITEMS,
@@ -856,20 +857,20 @@ export default function App() {
 
                 <div>
                   <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 28, marginBottom: 12 }}>
-                    PROOF &amp; CERTIFICATIONS
+                    PROOF &amp; CERTIFICATIONS ({CERTIFICATIONS.length})
                   </h3>
                   <div className="par-stack">
-                    <div className="par-box">
-                      <h4>Intro to Digital Marketing — RevoU (Feb 2026)</h4>
-                      <p>1-week intensive mini course · Certificate No. DMMC-09022026-01-1-00046.</p>
-                    </div>
-                    <div className="par-box">
-                      <h4>Official Internship Certificate — Radio CBB 105.4 FM (Jul 2025)</h4>
-                      <p>Awarded to Universitas Pamulang intern for visual design and campaign delivery.</p>
-                    </div>
+                    {CERTIFICATIONS.map((cert) => (
+                      <div key={`${cert.issuer}-${cert.date}-${cert.title}`} className="par-box">
+                        <h4>
+                          {cert.title} — {cert.issuer} ({cert.date})
+                        </h4>
+                        <p>{cert.detail}</p>
+                      </div>
+                    ))}
                     <div className="par-box">
                       <h4>Tools &amp; Stack</h4>
-                      <p>Adobe Illustrator, Adobe Photoshop, Affinity, Figma, Framer, React, ReactBits, Canva.</p>
+                      <p>CapCut / VN, AI Prompting, TikTok / IG, Adobe Photoshop, Illustrator, Affinity, Figma, Framer, React, Canva.</p>
                     </div>
                   </div>
                 </div>
