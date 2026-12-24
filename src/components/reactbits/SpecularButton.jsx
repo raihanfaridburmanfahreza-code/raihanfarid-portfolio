@@ -218,14 +218,26 @@ const SpecularButton = ({
   useEffect(() => {
     const button = buttonRef.current;
     const canvas = canvasRef.current;
-    const gl = canvas?.getContext('webgl2', {
+    const isNarrowOrTouch =
+      window.innerWidth <= 900 || (window.matchMedia?.('(hover: none)').matches ?? false);
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+    // Skip per-button WebGL2 contexts on mobile/touch to avoid mobile WebGL context limits
+    if (!button || !canvas || isNarrowOrTouch || reduce) {
+      if (button) button.setAttribute('data-fallback', 'true');
+      return undefined;
+    }
+    const gl = canvas.getContext('webgl2', {
       alpha: true,
       premultipliedAlpha: true,
       antialias: false,
       depth: false,
       stencil: false
     });
-    if (!button || !canvas || !gl) return undefined;
+    if (!gl) {
+      button.setAttribute('data-fallback', 'true');
+      return undefined;
+    }
+    button.removeAttribute('data-fallback');
     const program = link(gl);
     if (!program) return undefined;
     const uniforms = {};
@@ -240,7 +252,6 @@ const SpecularButton = ({
     gl.bindVertexArray(null);
 
     const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
-    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
     const colors = new Map();
     const view = { width: 1, height: 1, ratio: 1 };
     const pointer = { x: 0, y: 0, known: false };

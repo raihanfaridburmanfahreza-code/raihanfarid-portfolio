@@ -15,6 +15,7 @@ import {
   ScrollTickerBand,
 } from './components/ScrollChoreography';
 import {
+  AI_COMMERCE_PILLARS,
   ARCHIVE_WORKS,
   DOSSIER_ITEMS,
   EXPERIENCE,
@@ -34,6 +35,17 @@ export default function App() {
   const [activeSlideIndex, setActiveSlideIndex] = useState(0);
   const [activeTocIndex, setActiveTocIndex] = useState(0);
   const [copied, setCopied] = useState('');
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined' ? window.innerWidth <= 720 : false
+  );
+
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 720px)');
+    const onChange = (e) => setIsMobile(e.matches);
+    setIsMobile(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
 
   const visibleWorks =
     filter === 'ALL' ? ARCHIVE_WORKS : ARCHIVE_WORKS.filter((item) => item.category === filter);
@@ -86,9 +98,7 @@ export default function App() {
         <div className="wrap top-nav-inner">
           <a href="#cover" className="rf-oval-wrap" aria-label="Portfolio Home">
             <span className="rf-oval">RF</span>
-            <span style={{ fontWeight: 700, fontSize: 13, letterSpacing: '0.1em' }}>
-              PORTFOLIO
-            </span>
+            <span className="brand-label-text">PORTFOLIO</span>
           </a>
 
           <nav className="nav-links" aria-label="Primary navigation">
@@ -101,7 +111,7 @@ export default function App() {
             <a href="#contact">Contact</a>
           </nav>
 
-          <div style={{ display: 'flex', gap: 10 }}>
+          <div className="top-nav-actions">
             <a href="./cv.html" target="_blank" rel="noopener noreferrer" className="btn">
               English CV ↗
             </a>
@@ -135,6 +145,7 @@ export default function App() {
               vignette={0.42}
               clickEffect="glitch"
               pageLoadAnimation={false}
+              dpr={isMobile ? 1 : undefined}
             />
           </div>
           <div className="cover-scrim" aria-hidden="true" />
@@ -164,10 +175,10 @@ export default function App() {
             >
               <div>
                 <p className="cover-byline">
-                  Curated by {PROFILE.name} — Visual Design, Editorial &amp; Web
+                  Curated by {PROFILE.name} — Visual Design, AI Content &amp; Commerce Media
                 </p>
                 <p className="cover-subnote">
-                  {PROFILE.university} · Click anywhere across the terminal backdrop for glitch pulse.
+                  {PROFILE.university} · Open for Account Manager — AI Commerce &amp; Creative Roles.
                 </p>
               </div>
 
@@ -251,11 +262,11 @@ export default function App() {
                     items={FLEX_SHOWCASE_ITEMS}
                     preset="liquid"
                     intro="bloom"
-                    cardHeight={0.56}
-                    gap={18}
+                    cardHeight={isMobile ? 0.54 : 0.56}
+                    gap={isMobile ? 12 : 18}
                     radius={0}
                     squeeze={0.22}
-                    dispersion={0.36}
+                    dispersion={isMobile ? 0.2 : 0.36}
                     focusOnClick
                     captions
                     captureWheel={false}
@@ -298,6 +309,71 @@ export default function App() {
                     </a>
                   </div>
                 </div>
+              </div>
+            </ScrollRevealBlock>
+
+            {/* CCTV VISION FEATURED DUO + AI COMMERCE READINESS */}
+            <ScrollRevealBlock delay={0.12} style={{ marginTop: 40 }}>
+              <div className="cctv-grid">
+                <article
+                  className="cctv-card"
+                  onClick={() =>
+                    openModal({
+                      image: './assets/works/cctv-vision-01.jpg',
+                      title: 'CCTV Vision 01 — Street Telemetry',
+                      subtitle:
+                        'AI-prompted editorial portrait fusing coastal low-angle framing with [CCTV_04] bounding boxes, magenta pixel faults, and OCR memory-error telemetry.',
+                    })
+                  }
+                >
+                  <div className="cctv-card-media">
+                    <img
+                      src="./assets/works/cctv-vision-01.jpg"
+                      alt="CCTV Vision 01 — Street Telemetry"
+                      loading="lazy"
+                    />
+                    <span className="cctv-badge">CCTV VISION · 01</span>
+                  </div>
+                  <div className="cctv-meta">
+                    <strong>CCTV Vision 01 — Street Telemetry</strong>
+                    <span>AI visual prompting · [CCTV_04] HUD, OCR telemetry &amp; hot-magenta pixel fault overlay.</span>
+                  </div>
+                </article>
+
+                <article
+                  className="cctv-card"
+                  onClick={() =>
+                    openModal({
+                      image: './assets/works/cctv-vision-02.jpg',
+                      title: 'CCTV Vision 02 — Vision Studio',
+                      subtitle:
+                        'Wide low-angle street fashion study with [subject_track] & [PART_torso] computer-vision overlays and magenta pixel corruption mask.',
+                    })
+                  }
+                >
+                  <div className="cctv-card-media">
+                    <img
+                      src="./assets/works/cctv-vision-02.jpg"
+                      alt="CCTV Vision 02 — Vision Studio"
+                      loading="lazy"
+                    />
+                    <span className="cctv-badge">CCTV VISION · 02</span>
+                  </div>
+                  <div className="cctv-meta">
+                    <strong>CCTV Vision 02 — Vision Studio</strong>
+                    <span>AI visual prompting · Wide-angle lookbook pose with [PART_head / torso] tracking boxes.</span>
+                  </div>
+                </article>
+              </div>
+
+              <div className="ai-pillars-grid">
+                {AI_COMMERCE_PILLARS.map((pillar) => (
+                  <div key={pillar.code} className="ai-pillar">
+                    <div className="ai-pillar-code">AI COMMERCE · {pillar.code}</div>
+                    <h3>{pillar.title}</h3>
+                    <p>{pillar.body}</p>
+                  </div>
+                ))}
               </div>
             </ScrollRevealBlock>
           </div>
@@ -355,14 +431,14 @@ export default function App() {
                     items={INDEX_SECTIONS.map((s) => s.label)}
                     defaultSelected={0}
                     side="left"
-                    fontSize={1.75}
-                    spacing={1.55}
-                    curve={0.85}
-                    tilt={7}
-                    blur={1.4}
+                    fontSize={isMobile ? 1.25 : 1.75}
+                    spacing={isMobile ? 1.65 : 1.55}
+                    curve={isMobile ? 0.45 : 0.85}
+                    tilt={isMobile ? 5 : 7}
+                    blur={isMobile ? 0.8 : 1.4}
                     fade={0.28}
                     minOpacity={0.14}
-                    inset={32}
+                    inset={isMobile ? 16 : 32}
                     textColor="#737373"
                     activeColor="#ffffff"
                     onChange={(idx) => setActiveTocIndex(idx)}
@@ -821,11 +897,11 @@ export default function App() {
                   itemColor="#ffffff"
                   itemTextColor="#000000"
                   labelColor="#ffffff"
-                  width={216}
-                  height={152}
+                  width={isMobile ? 176 : 216}
+                  height={isMobile ? 128 : 152}
                   radius={12}
-                  spread={195}
-                  lift={34}
+                  spread={isMobile ? 140 : 195}
+                  lift={isMobile ? 18 : 34}
                   tilt={7}
                   onSelect={handleDossierSelect}
                 />

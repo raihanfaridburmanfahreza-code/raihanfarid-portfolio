@@ -31,8 +31,8 @@ export const INDEX_SECTIONS = [
     label: 'Selected Works Reel',
     group: 'VISUAL SHOWCASE',
     summary:
-      'Interactive liquid-lens gallery spotlighting music tee graphics (Patti Smith, Alvvays, The Radio Dept., The Sundays, Sade), Aphex Twin posters, ASCII glitch prints, and zine spreads.',
-    metric: '12 Featured Pieces · WebGL Carousel',
+      'Interactive liquid-lens gallery spotlighting CCTV Vision AI-prompted telemetry visuals, music tee graphics (Patti Smith, Alvvays, The Radio Dept., The Sundays, Sade), Aphex Twin posters, ASCII glitch prints, and zine spreads.',
+    metric: '14 Featured Pieces · WebGL Carousel',
   },
   {
     id: 'campaigns',
@@ -67,8 +67,8 @@ export const INDEX_SECTIONS = [
     label: 'Graphic Archive',
     group: 'PSD 2–22 & ZINE ARCHIVE',
     summary:
-      'Full filterable catalog spanning music apparel mockups, CRT/ASCII posters, AONC bumper stickers, protest zines, and Framer direction works.',
-    metric: '20 Cataloged Artworks · B/W Toggles',
+      'Full filterable catalog spanning CCTV Vision AI visuals, music apparel mockups, CRT/ASCII posters, AONC bumper stickers, protest zines, and Framer direction works.',
+    metric: '22 Cataloged Artworks · B/W Toggles',
   },
   {
     id: 'system',
@@ -91,6 +91,9 @@ export const INDEX_SECTIONS = [
 ];
 
 export const TICKER_ITEMS = [
+  'CCTV VISION 01',
+  'CCTV VISION 02',
+  'AI COMMERCE WORKFLOW',
   'PATTI SMITH',
   'ALVVAYS',
   'THE RADIO DEPT.',
@@ -101,11 +104,45 @@ export const TICKER_ITEMS = [
   'SADE',
   'AONC STICKERS',
   'RESIST V2',
-  'DOPAMINE V3',
   'CONNECTS.PEOPLE',
 ];
 
+export const AI_COMMERCE_PILLARS = [
+  {
+    code: '01',
+    title: 'AI Prompting & Visual Direction',
+    body: 'Prompt-led art direction and glitch/editorial asset generation—demonstrated in the CCTV Vision series (VISION_STUDIO HUD & pixel-fault aesthetics) alongside rapid campaign mockups.',
+  },
+  {
+    code: '02',
+    title: 'TikTok & Social Upload Workflows',
+    body: 'Hands-on social campaign packaging (4-panel carousels, hook-driven copy, and feed consistency) built through Radio CBB 105.4 FM internship deliverables and RevoU Digital Marketing training.',
+  },
+  {
+    code: '03',
+    title: 'Basic Video & Content Packaging',
+    body: 'Short-form visual pacing, basic editing workflow (CapCut / VN), clean typography overlays, and rapid thumbnail/cover iteration designed to keep audiences engaged.',
+  },
+  {
+    code: '04',
+    title: 'Multi-Account Scale & KPI Mindset',
+    body: 'Structured asset systems, repeatable templates, and organized Software Engineering discipline ready to support high-volume account management and target-oriented GMV execution.',
+  },
+];
+
 export const FLEX_SHOWCASE_ITEMS = [
+  {
+    src: './assets/works/cctv-vision-01.jpg',
+    alt: 'CCTV Vision 01 — coastal low-angle portrait overlaid with hot-magenta computer-vision tracking frames and fault telemetry',
+    title: 'CCTV VISION 01 — STREET TELEMETRY',
+    subtitle: 'AI Visual Direction · [CCTV_04] HUD & Fault Glitch',
+  },
+  {
+    src: './assets/works/cctv-vision-02.jpg',
+    alt: 'CCTV Vision 02 — wide low-angle fashion shot overlaid with magenta tracking boxes and pixel corruption mask',
+    title: 'CCTV VISION 02 — VISION STUDIO',
+    subtitle: 'AI Visual Direction · [PART_head / torso] Tracking',
+  },
   {
     src: './assets/works/psd-17-patti-smith.jpg',
     alt: 'Patti Smith distressed crimson and white halftone guitar crewneck mockup',
@@ -187,6 +224,24 @@ export const FLEX_SHOWCASE_ITEMS = [
 ];
 
 export const ARCHIVE_WORKS = [
+  {
+    id: 'cctv-vision-01',
+    category: 'DIGITAL & GLITCH',
+    tag: 'CCTV VISION · AI PROMPT',
+    title: 'CCTV Vision 01 — Street Telemetry',
+    subtitle: 'AI-directed editorial portrait fusing sun-drenched coastal framing with [CCTV_04] tracking boxes, magenta pixel faults, and OCR memory-error telemetry.',
+    image: './assets/works/cctv-vision-01.jpg',
+    aspect: '4 / 5',
+  },
+  {
+    id: 'cctv-vision-02',
+    category: 'DIGITAL & GLITCH',
+    tag: 'CCTV VISION · AI PROMPT',
+    title: 'CCTV Vision 02 — Vision Studio',
+    subtitle: 'Wide low-angle street fashion study framed by [subject_track] and [PART_torso] bounding overlays with high-contrast magenta corruption masks.',
+    image: './assets/works/cctv-vision-02.jpg',
+    aspect: '2 / 3',
+  },
   {
     id: 'psd-17-patti',
     category: 'MUSIC & APPAREL',
