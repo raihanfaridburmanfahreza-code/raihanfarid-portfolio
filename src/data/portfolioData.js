@@ -8,7 +8,6 @@ export const PROFILE = {
   email: 'raihanfaridburmanfahreza@gmail.com',
   links: {
     vercel: 'https://raihanfarid-portfolio.vercel.app/',
-    framer: 'https://raihanfarid.framer.website/',
     figmaMake: 'https://www.figma.com/make/eCdMu5pNKhK9dPwOE0nS6Y',
     figmaDesign: 'https://www.figma.com/design/2KZAacYuts4WKjuwizApHC',
     github: 'https://github.com/raihanfaridburmanfahreza-code',
@@ -67,7 +66,7 @@ export const INDEX_SECTIONS = [
     label: 'Graphic Archive',
     group: 'PSD 2–22 & ZINE ARCHIVE',
     summary:
-      'Full filterable catalog spanning CCTV Vision AI visuals, music apparel mockups, CRT/ASCII posters, AONC bumper stickers, protest zines, and Framer direction works.',
+      'Full filterable catalog spanning CCTV Vision AI visuals, music apparel mockups, CRT/ASCII posters, AONC bumper stickers, protest zines, and digital explorations.',
     metric: '22 Cataloged Artworks · B/W Toggles',
   },
   {
@@ -85,8 +84,8 @@ export const INDEX_SECTIONS = [
     label: 'Contact & CV',
     group: 'CHANNELS & PRINT PDFS',
     summary:
-      'Direct links to Vercel live build, Framer archive, Figma Design file, GitHub, Instagram accounts, and printable 2-page English CV.',
-    metric: 'Vercel · Framer · English CV PDF',
+      'Direct links to Vercel live build, Figma Design file, GitHub, Instagram accounts, and printable 2-page English CV.',
+    metric: 'Vercel · GitHub · English CV PDF',
   },
 ];
 
@@ -400,7 +399,7 @@ export const ARCHIVE_WORKS = [
     category: 'DIGITAL & GLITCH',
     tag: 'UNTITLEDVIDEOTAPE · 2026',
     title: 'Visual Explorations Vol. 1',
-    subtitle: 'Mixed-media poster exploration from raihanfarid.framer.website.',
+    subtitle: 'Mixed-media poster exploration from untitledvideotape digital series.',
     image: './assets/visual-explorations-1.png',
     aspect: '4 / 3',
   },
@@ -433,65 +432,51 @@ export const ARCHIVE_WORKS = [
   },
 ];
 
-export const CERTIFICATIONS = [
-  {
-    title: 'AI in Digital Content for Student Entrepreneurship Innovation',
-    issuer: 'Ioda Academy',
-    date: 'Sep 15, 2026',
-    detail: 'Certificate No. WS-CERT-2026-E46156 · "Pemanfaatan Artificial Intelligence dalam Pengembangan Konten Digital untuk Inovasi Kewirausahaan Mahasiswa."',
-    highlight: true,
-  },
-  {
-    title: 'Financial Literacy & Job Readiness (You RISE Programme)',
-    issuer: 'DBS Foundation & Plan Indonesia',
-    date: 'Sep 15, 2026',
-    detail: 'Certificate of Training Completion — Youth be Ready, Inclusive, Skilled, and Empowered Programme.',
-    highlight: true,
-  },
-  {
-    title: '13th National Seminar on Literature, Linguistics & Language Teaching (NASELLLT-13)',
-    issuer: 'Universitas Pamulang — English Department',
-    date: 'May 21, 2026',
-    detail: 'Certificate No. 0965/C.13/UNPAM/SERT./V/2026 · Participant · "Cultural Identity and Resistance in the Digital Age."',
-    highlight: false,
-  },
-  {
-    title: 'Intro to Digital Marketing — Mini Course',
-    issuer: 'RevoU',
-    date: 'Feb 2026',
-    detail: 'Certificate No. DMMC-09022026-01-1-00046 · 1-week intensive training on digital channels & strategy.',
-    highlight: true,
-  },
-  {
-    title: 'Official Internship Certificate — Visual Designer',
-    issuer: 'Radio CBB 105.4 FM',
-    date: 'Jul 2025',
-    detail: 'Awarded to Universitas Pamulang intern for visual design and social campaign delivery.',
-    highlight: false,
-  },
-  {
-    title: 'PMkM Community Service Certificate (Academic Year 2024/2025)',
-    issuer: 'Universitas Pamulang — Faculty of Letters',
-    date: 'Jun 24, 2025',
-    detail: 'No. 740/C.13//UNPAM/KM/VI/2025 · Active participation & contribution in community empowerment.',
-    highlight: false,
-  },
-  {
-    title: 'Sastrapreneur Events — "Nusantara dalam Sastra"',
-    issuer: 'Universitas Pamulang — Faculty of Letters',
-    date: 'Sep 13, 2023',
-    detail: 'Participant certificate for literary entrepreneurship event.',
-    highlight: false,
-  },
-];
-
 export const DOSSIER_ITEMS = [
   { label: 'Ioda AI Content Cert', value: 'system' },
   { label: 'DBS You RISE Cert', value: 'system' },
+  { label: 'NASELLLT-13 Seminar', value: 'system' },
   { label: 'NOSLLTL Journal (DOI)', value: 'publication' },
-  { label: 'Kompasiana 5W+1H', value: 'journalism' },
-  { label: 'RevoU DMMC-09022026', value: 'system' },
+  { label: 'Radio CBB 105.4 FM', value: 'system' },
   { label: 'Open English CV', value: 'cv' },
+];
+
+export const CERTIFICATIONS = [
+  {
+    title: 'AI in Digital Content Development — Ioda Academy',
+    meta: '15 Sep 2026 · Certificate No. WS-CERT-2026-E46156',
+    detail: 'Completed webinar "Pemanfaatan Artificial Intelligence dalam Pengembangan Konten Digital untuk Inovasi Kewirausahaan Mahasiswa".',
+  },
+  {
+    title: 'Financial Literacy & Job Readiness — DBS Foundation & Plan Indonesia',
+    meta: '15 Sep 2026 · You RISE Programme',
+    detail: 'Completed training module under Youth be Ready, Inclusive, Skilled, and Empowered Programme (You RISE).',
+  },
+  {
+    title: '13th National Seminar (NASELLLT-13) — Universitas Pamulang',
+    meta: '21 May 2026 · No. 0965/C.13/UNPAM/SERT./V/2026',
+    detail: 'Participant — "Cultural Identity and Resistance Through Literature, Linguistics and Language Teaching in The Digital Age".',
+  },
+  {
+    title: 'Intro to Digital Marketing — RevoU Mini Course',
+    meta: 'Feb 2026 · Cert No. DMMC-09022026-01-1-00046',
+    detail: '1-week intensive training covering digital marketing channels, social media funnels, and campaign fundamentals.',
+  },
+  {
+    title: 'Official Internship Certificate — Radio CBB 105.4 FM',
+    meta: 'Jul 2025 · Universitas Pamulang Visual Design Intern',
+    detail: 'Awarded upon completion of visual design and multi-platform campaign delivery internship.',
+  },
+  {
+    title: 'PMkM Community Service — Universitas Pamulang',
+    meta: '24 Jun 2025 · No. 740/C.13//UNPAM/KM/VI/2025',
+    detail: 'Active participation and contribution in Pengabdian Mahasiswa kepada Masyarakat (Academic Year 2024/2025), English Literature Study Program.',
+  },
+  {
+    title: 'Sastrapreneur Events — Universitas Pamulang',
+    meta: '13 Sep 2023 · Faculty of Letters',
+    detail: 'Participant in Sastrapreneur seminar themed "Nusantara dalam Sastra".',
+  },
 ];
 
 export const NEWS_5W1H = [

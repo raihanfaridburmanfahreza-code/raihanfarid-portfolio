@@ -215,22 +215,6 @@ export default function App() {
                 >
                   Graphic Archive ({ARCHIVE_WORKS.length})
                 </SpecularButton>
-                <SpecularButton
-                  size="md"
-                  radius={2}
-                  tint="#ffffff"
-                  tintOpacity={0.04}
-                  blur={8}
-                  textColor="#f5f5f5"
-                  lineColor="#ffffff"
-                  baseColor="#404040"
-                  intensity={0.9}
-                  idleIntensity={0.28}
-                  className="specular-brutal"
-                  onClick={() => window.open(PROFILE.links.framer, '_blank', 'noopener,noreferrer')}
-                >
-                  Framer Site ↗
-                </SpecularButton>
               </div>
             </motion.div>
           </HeroScrollStage>
@@ -857,20 +841,23 @@ export default function App() {
 
                 <div>
                   <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 28, marginBottom: 12 }}>
-                    PROOF &amp; CERTIFICATIONS ({CERTIFICATIONS.length})
+                    CERTIFICATIONS ({CERTIFICATIONS.length}) &amp; STACK
                   </h3>
                   <div className="par-stack">
                     {CERTIFICATIONS.map((cert) => (
-                      <div key={`${cert.issuer}-${cert.date}-${cert.title}`} className="par-box">
-                        <h4>
-                          {cert.title} — {cert.issuer} ({cert.date})
-                        </h4>
-                        <p>{cert.detail}</p>
+                      <div key={cert.title} className="par-box" style={{ padding: '12px 15px' }}>
+                        <h4>{cert.title}</h4>
+                        <p style={{ fontSize: 12, fontWeight: 600, color: 'var(--vermilion)', marginBottom: 3 }}>
+                          {cert.meta}
+                        </p>
+                        <p style={{ fontSize: 12.8 }}>{cert.detail}</p>
                       </div>
                     ))}
-                    <div className="par-box">
+                    <div className="par-box" style={{ padding: '12px 15px' }}>
                       <h4>Tools &amp; Stack</h4>
-                      <p>CapCut / VN, AI Prompting, TikTok / IG, Adobe Photoshop, Illustrator, Affinity, Figma, Framer, React, Canva.</p>
+                      <p style={{ fontSize: 12.8 }}>
+                        AI Prompting, CapCut / VN, TikTok &amp; Instagram Workflows, Adobe Photoshop, Adobe Illustrator, Affinity, Figma, React, ReactBits, Canva.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -971,9 +958,6 @@ export default function App() {
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: 13.5 }}>
                     <a href={PROFILE.links.vercel} target="_blank" rel="noopener noreferrer">
                       Vercel Live — {PROFILE.links.vercel} ↗
-                    </a>
-                    <a href={PROFILE.links.framer} target="_blank" rel="noopener noreferrer">
-                      Framer Portfolio — {PROFILE.links.framer} ↗
                     </a>
                     <a href={PROFILE.links.figmaDesign} target="_blank" rel="noopener noreferrer">
                       Figma Design — {PROFILE.links.figmaDesign} ↗
