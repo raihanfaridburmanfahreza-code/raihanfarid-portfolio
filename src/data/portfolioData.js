@@ -8,6 +8,7 @@ export const PROFILE = {
   email: 'raihanfaridburmanfahreza@gmail.com',
   links: {
     vercel: 'https://raihanfarid-portfolio.vercel.app/',
+    riddlebushApp: 'https://riddlebushapp.vercel.app/index.html',
     figmaMake: 'https://www.figma.com/make/eCdMu5pNKhK9dPwOE0nS6Y',
     figmaDesign: 'https://www.figma.com/design/2KZAacYuts4WKjuwizApHC',
     github: 'https://github.com/raihanfaridburmanfahreza-code',
@@ -32,6 +33,15 @@ export const INDEX_SECTIONS = [
     summary:
       'Interactive liquid-lens gallery spotlighting CCTV Vision AI-prompted telemetry visuals, music tee graphics (Patti Smith, Alvvays, The Radio Dept., The Sundays, Sade), Aphex Twin posters, ASCII glitch prints, and zine spreads.',
     metric: '14 Featured Pieces · WebGL Carousel',
+  },
+  {
+    id: 'apps',
+    code: '01B',
+    label: 'AI Apps & PWA Hub',
+    group: 'CREATIVE TECH · 8 LIVE APPS',
+    summary:
+      'Riddlebush Archive Mega Studio // Core V6.2 — an AI-built creative PWA hub hosting 8 live browser tools including CCTV Vision Studio, ImageTrack Studio, Blob Tracker, and Datamosh Engine.',
+    metric: '8 Live Vercel Apps · PWA Ready',
   },
   {
     id: 'campaigns',
@@ -90,6 +100,9 @@ export const INDEX_SECTIONS = [
 ];
 
 export const TICKER_ITEMS = [
+  'RIDDLEBUSH PWA HUB',
+  '8 LIVE AI APPS',
+  'CCTV VISION STUDIO',
   'CCTV VISION 01',
   'CCTV VISION 02',
   'AI COMMERCE WORKFLOW',
@@ -104,6 +117,81 @@ export const TICKER_ITEMS = [
   'AONC STICKERS',
   'RESIST V2',
   'CONNECTS.PEOPLE',
+];
+
+export const RIDDLEBUSH_APPS = [
+  {
+    name: 'CCTV Vision Studio',
+    badge: 'NEW PRO',
+    category: 'SATELLITE VITE APP',
+    description:
+      'Surveillance aesthetic & machine-vision glitch processor with MediaPipe AI tracking, customizable HUD overlays, retro CRT scanlines, and 2X supersampled export.',
+    tags: ['MediaPipe AI', 'CCTV Glitch', 'Canvas 2D', 'HUD Overlay'],
+    url: 'https://cctv-vision-studio.vercel.app/',
+  },
+  {
+    name: 'ImageTrack Studio',
+    badge: 'NEW PRO',
+    category: 'LOCAL CORE ENGINE',
+    description:
+      'Creative object & contrast HUD tracking system with 25 target reticle shapes, quadrant scan mode, neon filters, and touch-gesture optimization.',
+    tags: ['React 19', 'Canvas 2D', '25 Shapes', 'PWA Ready'],
+    url: 'https://riddlebushapp.vercel.app/imagetrack/index.html',
+  },
+  {
+    name: 'Blob Tracker',
+    badge: 'PRO',
+    category: 'LOCAL CORE ENGINE',
+    description:
+      'Interactive AI pose & motion detection visual system built for VJ performances, digital art installations, and live camera tracking.',
+    tags: ['MediaPipe', 'Face & Pose', 'Live Camera', 'Space Mono HUD'],
+    url: 'https://riddlebushapp.vercel.app/tracker.html',
+  },
+  {
+    name: 'Datamosh Engine',
+    badge: 'BETA',
+    category: 'LOCAL CORE ENGINE',
+    description:
+      'Browser-based video compression glitch simulator featuring I-Frame drop and iconic pixel-melt / bleed effects with WebM export.',
+    tags: ['Video Glitch', 'I-Frame Drop', 'Pixel Melt', 'Export WebM'],
+    url: 'https://riddlebushapp.vercel.app/datamosh.html',
+  },
+  {
+    name: 'Grid Tools Studio',
+    badge: 'NODE',
+    category: 'SATELLITE VITE APP',
+    description:
+      'Generative slit-scan distortion tool powered by seeded RNG processing and AI aesthetic annotations.',
+    tags: ['Slit-Scan', 'Generative RNG', 'Vite', 'AI Annotation'],
+    url: 'https://riddlebushgridtools.vercel.app/',
+  },
+  {
+    name: 'Proyek-PiP Compositor',
+    badge: 'APP',
+    category: 'SATELLITE VITE APP',
+    description:
+      'Picture-in-picture video compositor with dynamic rulers, pan/zoom workspace, multi-layer control, and 60fps rendering.',
+    tags: ['PiP Compositor', 'Multi-Layer', 'Dynamic Rulers', '60 FPS'],
+    url: 'https://pip-editor.vercel.app',
+  },
+  {
+    name: 'Texture & Typography',
+    badge: 'NODE',
+    category: 'SATELLITE VITE APP',
+    description:
+      'Typography & texture layout studio for cyberpunk grids, poster collages, and dynamic layer blend modes.',
+    tags: ['Typography Studio', 'Cyberpunk Grids', 'Poster Layout', 'Blend Modes'],
+    url: 'https://editor-tts.vercel.app',
+  },
+  {
+    name: 'Blueprint Data Engine',
+    badge: 'NODE',
+    category: 'SATELLITE VITE APP',
+    description:
+      'Architectural blueprint generator, custom typographic stamps, and visual asset builder with dynamic gravity nodes.',
+    tags: ['Generative Blueprint', 'Gravity Nodes', 'Vector Stamps', 'Data Engine'],
+    url: 'https://riddlebush-generator.vercel.app/',
+  },
 ];
 
 export const AI_COMMERCE_PILLARS = [

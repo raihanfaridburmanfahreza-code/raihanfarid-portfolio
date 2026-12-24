@@ -264,6 +264,147 @@ button {
   padding: 10px 18px !important;
 }
 
+/* AI-Built PWA Hub & 8 Live Apps Grid */
+.pwa-hero-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 0;
+  border: 1px solid var(--rule-dark);
+  background: #0a0a0a;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.pwa-hero-media {
+  border-right: 1px solid var(--rule-dark);
+  background: #050505;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.pwa-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pwa-hero-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pwa-status {
+  display: inline-block;
+  padding: 4px 9px;
+  border: 1px solid var(--vermilion);
+  color: var(--vermilion);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.pwa-hero-body h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  line-height: 0.98;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.pwa-hero-body p {
+  font-size: 13.5px;
+  color: var(--muted-dark);
+  line-height: 1.55;
+}
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.app-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--rule-dark);
+  background: #0b0b0b;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.app-card:hover {
+  border-color: var(--vermilion);
+  background: #121212;
+}
+
+.app-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+}
+
+.app-badge {
+  padding: 2px 6px;
+  background: var(--vermilion);
+  color: var(--white);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.app-card h4 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1.08;
+  text-transform: uppercase;
+  margin: 8px 0 6px;
+  color: var(--white);
+}
+
+.app-card p {
+  font-size: 12.2px;
+  color: var(--muted-dark);
+  line-height: 1.48;
+}
+
+.app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.app-tag {
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.app-launch {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vermilion);
+}
+
 /* CCTV Vision & AI Commerce Highlight Strip */
 .cctv-grid {
   display: grid;
@@ -1125,6 +1266,19 @@ button {
     grid-template-columns: 1fr;
   }
 
+  .pwa-hero-card {
+    grid-template-columns: 1fr;
+  }
+
+  .pwa-hero-media {
+    border-right: none;
+    border-bottom: 1px solid var(--rule-dark);
+  }
+
+  .apps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .cctv-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
@@ -1297,6 +1451,14 @@ button {
 
   .cctv-grid {
     grid-template-columns: 1fr;
+  }
+
+  .apps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pwa-hero-body {
+    padding: 18px;
   }
 
   .scale-specimen {

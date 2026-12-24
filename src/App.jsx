@@ -24,6 +24,7 @@ import {
   INDEX_SECTIONS,
   NEWS_5W1H,
   PROFILE,
+  RIDDLEBUSH_APPS,
   TICKER_ITEMS,
 } from './data/portfolioData';
 
@@ -104,6 +105,7 @@ export default function App() {
 
           <nav className="nav-links" aria-label="Primary navigation">
             <a href="#showcase">Showcase</a>
+            <a href="#apps">AI Apps</a>
             <a href="#contents">Index</a>
             <a href="#campaigns">Campaigns</a>
             <a href="#connectspeople">connects.people</a>
@@ -358,6 +360,93 @@ export default function App() {
                     <h3>{pillar.title}</h3>
                     <p>{pillar.body}</p>
                   </div>
+                ))}
+              </div>
+            </ScrollRevealBlock>
+          </div>
+        </section>
+
+        {/* 01B · AI-BUILT PWA HUB & 8 LIVE CREATIVE APPS */}
+        <section id="apps" className="band band--dark">
+          <div className="wrap">
+            <ScrollSectionBar title="1.2 RIDDLEBUSH ARCHIVE — AI-BUILT PWA HUB (8 LIVE APPS)" num="01B" />
+
+            <ScrollRevealBlock>
+              <div className="pwa-hero-card">
+                <div
+                  className="pwa-hero-media"
+                  onClick={() =>
+                    openModal({
+                      image: './assets/works/riddlebush-app-hub.jpg',
+                      title: 'Riddlebush Archive — Mega Studio // Core V6.2 (PWA Hub)',
+                      subtitle:
+                        'AI-assisted Progressive Web App uniting 8 live creative engines and satellite Vite apps.',
+                    })
+                  }
+                >
+                  <img
+                    src="./assets/works/riddlebush-app-hub.jpg"
+                    alt="Riddlebush Archive Mega Studio Core V6.2 PWA Hub interface"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="pwa-hero-body">
+                  <div>
+                    <span className="pwa-status">ONLINE · 8 LIVE APPS · PWA READY</span>
+                    <h3>RIDDLEBUSH ARCHIVE MEGA STUDIO // CORE V6.2</h3>
+                    <p>
+                      A Progressive Web App (PWA) hub built with AI-assisted workflows uniting 3 local core engines and 5 satellite Vite apps for real-time MediaPipe tracking, CCTV glitch processing, generative typography, and video compositing.
+                    </p>
+                  </div>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+                    <a
+                      href={PROFILE.links.riddlebushApp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn--vermilion"
+                    >
+                      Launch PWA Hub ↗
+                    </a>
+                    <a
+                      href="https://cctv-vision-studio.vercel.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                    >
+                      Open CCTV Vision Studio ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </ScrollRevealBlock>
+
+            <ScrollRevealBlock delay={0.08}>
+              <div className="apps-grid">
+                {RIDDLEBUSH_APPS.map((app) => (
+                  <a
+                    key={app.name}
+                    href={app.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="app-card"
+                  >
+                    <div>
+                      <div className="app-card-top">
+                        <span>{app.category}</span>
+                        <span className="app-badge">{app.badge}</span>
+                      </div>
+                      <h4>{app.name}</h4>
+                      <p>{app.description}</p>
+                      <div className="app-tags">
+                        {app.tags.map((tag) => (
+                          <span key={tag} className="app-tag">
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                    <span className="app-launch">Open Live App ↗</span>
+                  </a>
                 ))}
               </div>
             </ScrollRevealBlock>
@@ -958,6 +1047,9 @@ export default function App() {
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: 13.5 }}>
                     <a href={PROFILE.links.vercel} target="_blank" rel="noopener noreferrer">
                       Vercel Live — {PROFILE.links.vercel} ↗
+                    </a>
+                    <a href={PROFILE.links.riddlebushApp} target="_blank" rel="noopener noreferrer">
+                      Riddlebush PWA Hub (8 Apps) — {PROFILE.links.riddlebushApp} ↗
                     </a>
                     <a href={PROFILE.links.figmaDesign} target="_blank" rel="noopener noreferrer">
                       Figma Design — {PROFILE.links.figmaDesign} ↗
