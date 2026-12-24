@@ -1314,7 +1314,7 @@ button {
 
   .folder-stage {
     padding: 24px 12px 28px;
-    min-height: 490px;
+    min-height: 540px;
     justify-content: flex-end;
   }
 
@@ -1325,7 +1325,7 @@ button {
     align-items: flex-start;
     gap: 4px;
     font-size: 9.5px;
-    margin-bottom: 240px;
+    margin-bottom: 305px;
   }
 
   .folder-float__item {
